@@ -1,0 +1,63 @@
+/* style.css — the calm frame around the Moon-Lock: ink backdrop, the
+   canvas centred and letterboxed, two small soft buttons that never
+   shout. No outside fonts, no outside anything. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #1e2033;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  touch-action: none;
+}
+
+#sound,
+#again {
+  position: absolute;
+  font: 15px Georgia, "Palatino Linotype", serif;
+  letter-spacing: 1px;
+  color: #d8d3e8;
+  background: rgba(30, 32, 51, 0.55);
+  border: 1px solid rgba(201, 195, 217, 0.4);
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+#sound:hover,
+#again:hover {
+  background: rgba(58, 58, 88, 0.7);
+}
+
+#sound {
+  right: 16px;
+  bottom: 14px;
+}
+
+#again {
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  color: #f1d7a6;
+  border-color: rgba(232, 201, 138, 0.55);
+}
